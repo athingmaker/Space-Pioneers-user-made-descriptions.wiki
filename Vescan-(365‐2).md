@@ -6,11 +6,11 @@ Vescan is tidally locked to it's Star (365)
 ***
 
 
-Radius: x1.25 of earth
-Surface Gravity: 1.06g
-Est. Density: 84.8% that of Earth.
-Tectonics: Continental
-Atmosphere: Terran
-Oceans: Blood
-Has Life: Yes
-Moons: 0
+* Radius: x1.25 of earth
+* Surface Gravity: 1.06g
+* Est. Density: 84.8% that of Earth.
+* Tectonics: Continental
+* Atmosphere: Terran
+* Oceans: Blood
+* Has Life: Yes
+* Moons: 0
