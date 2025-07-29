@@ -1,6 +1,6 @@
-Vescan is a starterplanet, With a relatively average size. It's crust includes Petroleum, Malachite, Hematite, and Rock. It's surface includes Salt Peter, Quartz, Lime, Regolith, Sand, Water, and Trees.
+Vescan is a Starter Planet, With a relatively average size. It's crust includes Petroleum, Malachite, Hematite, and Rock. It's surface includes Salt Peter, Quartz, Lime, Regolith, Sand, Water, and Trees.
 It is a relatively populated planet with a moderate amount of bases scattered across it.
-Vescan is tidally locked to it's Star (365)
+Vescan is tidally locked to it's Star (363)
 
 
 ***
