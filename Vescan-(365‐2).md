@@ -2,6 +2,10 @@ Vescan is a starterplanet, With a relatively average size. It's crust includes P
 It is a relatively populated planet with a moderate amount of bases scattered across it.
 Vescan is tidally locked to it's Star (365)
 
+
+***
+
+
 Radius: x1.25 of earth
 Surface Gravity: 1.06g
 Est. Density: 84.8% that of Earth.
